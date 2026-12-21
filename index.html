@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Manoj — Graphic Designer & UI/UX Designer. 3D Personal Portfolio showcasing brand identity, UI/UX case studies, skills, experience, education, and resume." />
+  <title>Manoj — Graphic &amp; UI/UX Designer | 3D Portfolio</title>
+
+  <!-- Google Fonts: Syne (creative display) & Plus Jakarta Sans (clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Manoj Portfolio Home">
+        <span class="brand-cube" aria-hidden="true">M</span>
+        <span class="brand-text">MANOJ<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="section hero-section" data-observe>
+      <!-- Floating 3D Parallax Objects -->
+      <div class="hero-3d-stage" aria-hidden="true">
+        <div class="floating-3d-obj obj-cube" data-parallax="0.18">
+          <div class="cube-3d">
+            <span class="cube-face front">UI</span>
+            <span class="cube-face back">3D</span>
+            <span class="cube-face right">UX</span>
+            <span class="cube-face left">ID</span>
+            <span class="cube-face top"></span>
+            <span class="cube-face bottom"></span>
+          </div>
+        </div>
+
+        <div class="floating-3d-obj obj-ring" data-parallax="-0.14">
+          <div class="ring-3d"></div>
+        </div>
+
+        <div class="floating-3d-obj obj-slab" data-parallax="0.12">
+          <div class="slab-3d">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="floating-3d-obj obj-sphere" data-parallax="-0.2">
+          <div class="sphere-3d"></div>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <!-- Left Intro Content -->
+        <div class="hero-content">
+          <div class="eyebrow animate-text delay-1">
+            <span class="status-dot" aria-hidden="true"></span>
+            Graphic Designer &amp; UI/UX Designer
+          </div>
+
+          <h1 class="hero-title">
+            <span class="reveal-line animate-text delay-2">Hi, I’m <span class="highlight-red">Manoj</span>.</span>
+            <span class="reveal-line animate-text delay-3">Crafting Bold</span>
+            <span class="reveal-line animate-text delay-4">Brands &amp; <span class="rotating-word"
+                id="rotating-word">3D Interfaces</span></span>
+          </h1>
+
+          <p class="hero-description animate-text delay-5">
+            A creative <strong>Graphic Designer &amp; UI/UX Designer</strong> from Tamil Nadu crafting
+            memorable visual identities, intuitive digital products, and interactive web experiences
+            with clean typography and spatial 3D depth.
+          </p>
+
+          <div class="hero-cta animate-text delay-6">
+            <!-- <a href="#projects" class="btn btn-primary"> -->
+
+              <!-- <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg> -->
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-meta animate-text delay-6">
+            <div class="meta-item">
+              <span class="meta-number">6+</span>
+              <span class="meta-label">Featured Case Studies</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-number">Adobe &amp; Figma</span>
+              <span class="meta-label">Core Design Suite</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-number">HTML/CSS/JS</span>
+              <span class="meta-label">Interactive Prototyping</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3D Profile Card -->
+<div class="hero-visual">
+  <div class="profile-3d-wrapper tilt-card" data-tilt-max="14">
+    <div class="profile-card-3d">
+      <div class="card-glare" aria-hidden="true"></div>
+
+      <div class="profile-badge depth-3d">
+        <span>CREATIVE STUDIO</span>
+        <span>EST. 2025</span>
+      </div>
+
+      <div>
+        <img
+          src="1772707638982.png"
+          alt="Portrait placeholder illustration for Manoj, Graphic and UI/UX Designer"
+          class="profile-img"
+        />
+      </div>
+
+      <div class="profile-footer depth-3d">
+        <div>
+          <h2 class="profile-name">Manoj</h2>
+          <p class="profile-role">Graphic &amp; UI/UX Designer</p>
+        </div>
+        <span class="profile-location">Dindigul, IN</span>
+      </div>
+    </div>
+  </div>
+</div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="section about-section" data-observe>
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">01 / IDENTITY</span>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">
+          Bridging visual storytelling, brand precision, and human-centered UI/UX design.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-story reveal-on-scroll">
+          <h3 class="about-heading">
+            Turning raw ideas into clear, expressive, and purposeful design systems.
+          </h3>
+          <p>
+            I am <strong>Manoj</strong>, a motivated and detail-driven Graphic Designer and UI/UX
+            Designer with a strong foundation in visual communication, brand identity, logo
+            architecture, and interactive web interfaces.
+          </p>
+          <p>
+            Trained in <strong>Adobe Photoshop, Illustrator, and InDesign</strong> alongside modern
+            UI/UX workflows and frontend technologies (<strong>HTML5, CSS3, JavaScript</strong>), I
+            love exploring typography, geometric grids, color theory, and tactile 3D motion to create
+            designs that feel both effortless and unforgettable.
+          </p>
+          <p>
+            Outside design tools, I draw inspiration from cinema, travel, and technical blogs—always
+            studying how composition, pacing, and visual contrast shape human emotion.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-chip">Brand Storytelling</div>
+            <div class="pillar-chip">Pixel-Sharp UI</div>
+            <div class="pillar-chip">Print &amp; Digital</div>
+            <div class="pillar-chip">Bilingual: EN / TA</div>
+          </div>
+        </div>
+
+        <div class="about-cards reveal-on-scroll">
+          <article class="info-card-3d tilt-card" data-tilt-max="10">
+            <div class="card-glare" aria-hidden="true"></div>
+            <span class="info-index depth-3d">01</span>
+            <h4 class="depth-3d">Visual Identity</h4>
+            <p class="depth-3d">
+              Crafting distinctive logos, color palettes, and brand guidelines built to scale from
+              social screens to physical print.
+            </p>
+          </article>
+
+          <article class="info-card-3d tilt-card" data-tilt-max="10">
+            <div class="card-glare" aria-hidden="true"></div>
+            <span class="info-index depth-3d">02</span>
+            <h4 class="depth-3d">UI/UX Architecture</h4>
+            <p class="depth-3d">
+              Designing intuitive user flows, clean wireframes, and responsive component libraries
+              grounded in usability.
+            </p>
+          </article>
+
+          <article class="info-card-3d tilt-card" data-tilt-max="10">
+            <div class="card-glare" aria-hidden="true"></div>
+            <span class="info-index depth-3d">03</span>
+            <h4 class="depth-3d">Interactive Code</h4>
+            <p class="depth-3d">
+              Translating visual concepts directly into smooth HTML5, CSS3, and JavaScript
+              prototypes with 3D spatial polish.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section skills-section" data-observe>
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">02 / CAPABILITIES</span>
+        <h2 class="section-title">Skills &amp; Craft</h2>
+        <p class="section-subtitle">
+          Hover over each 3D red skill card to inspect core disciplines, tools, and proficiency.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill Card 1: Graphic Design -->
+        <article class="skill-card-3d red-card tilt-card reveal-on-scroll" data-tilt-max="12">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="skill-card-head depth-3d">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19 19 12 22 15 15 22z"></path>
+                <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="m2 2 7.586 7.586"></path>
+                <circle cx="11" cy="11" r="2"></circle>
+              </svg>
+            </span>
+            <span class="skill-badge">Visual Core</span>
+          </div>
+          <h3 class="skill-title depth-3d">Graphic Design</h3>
+          <p class="skill-desc depth-3d">
+            Strong aesthetic foundation in brand identity, vector art, editorial composition, and
+            print-ready visual assets.
+          </p>
+          <ul class="skill-bars depth-3d">
+            <li>
+              <div class="bar-label"><span>Logo &amp; Brand Identity</span><span>92%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="92%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>Typography &amp; Layout</span><span>90%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="90%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>Color Theory &amp; Print</span><span>88%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="88%"></div>
+              </div>
+            </li>
+          </ul>
+          <div class="skill-tags depth-3d">
+            <span>Branding</span>
+            <span>Vector Art</span>
+            <span>Print Media</span>
+          </div>
+        </article>
+
+        <!-- Skill Card 2: UI/UX Design -->
+        <article class="skill-card-3d red-card tilt-card reveal-on-scroll" data-tilt-max="12">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="skill-card-head depth-3d">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path>
+              </svg>
+            </span>
+            <span class="skill-badge">Product UX</span>
+          </div>
+          <h3 class="skill-title depth-3d">UI/UX Design</h3>
+          <p class="skill-desc depth-3d">
+            User-first interface architecture combining clear visual hierarchy, responsive grids,
+            and interactive prototypes.
+          </p>
+          <ul class="skill-bars depth-3d">
+            <li>
+              <div class="bar-label"><span>Wireframing &amp; Flows</span><span>88%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="88%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>Design Systems &amp; UI</span><span>90%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="90%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>Interactive Prototyping</span><span>85%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="85%"></div>
+              </div>
+            </li>
+          </ul>
+          <div class="skill-tags depth-3d">
+            <span>User Flows</span>
+            <span>Components</span>
+            <span>Responsive UI</span>
+          </div>
+        </article>
+
+        <!-- Skill Card 3: Frontend Code -->
+        <article class="skill-card-3d red-card tilt-card reveal-on-scroll" data-tilt-max="12">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="skill-card-head depth-3d">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </span>
+            <span class="skill-badge">Web Craft</span>
+          </div>
+          <h3 class="skill-title depth-3d">HTML, CSS &amp; JavaScript</h3>
+          <p class="skill-desc depth-3d">
+            Building semantic web layouts, modern CSS3 3D transforms, and clean vanilla JavaScript
+            micro-interactions.
+          </p>
+          <ul class="skill-bars depth-3d">
+            <li>
+              <div class="bar-label"><span>HTML5 Semantics</span><span>92%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="92%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>CSS3 / 3D / Flex &amp; Grid</span><span>90%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="90%"></div>
+              </div>
+            </li>
+
+          </ul>
+          <div class="skill-tags depth-3d">
+            <span>HTML5</span>
+            <span>CSS3 3D</span>
+
+          </div>
+        </article>
+
+        <!-- Skill Card 4: Design Software & Tools -->
+        <article class="skill-card-3d red-card tilt-card reveal-on-scroll" data-tilt-max="12">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="skill-card-head depth-3d">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 2 7l10 5 10-5-10-5Z"></path>
+                <path d="m2 17 10 5 10-5"></path>
+                <path d="m2 12 10 5 10-5"></path>
+              </svg>
+            </span>
+            <span class="skill-badge">Toolkit</span>
+          </div>
+          <h3 class="skill-title depth-3d">Design Software &amp; Tools</h3>
+          <p class="skill-desc depth-3d">
+            Industry-standard Adobe Creative Cloud suite paired with collaborative UI prototyping
+            platforms.
+          </p>
+          <ul class="skill-bars depth-3d">
+            <li>
+              <div class="bar-label"><span>Adobe Photoshop</span><span>92%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="92%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>Adobe Illustrator</span><span>94%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="94%"></div>
+              </div>
+            </li>
+            <li>
+              <div class="bar-label"><span>Adobe InDesign &amp; Figma</span><span>88%</span></div>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="88%"></div>
+              </div>
+            </li>
+          </ul>
+          <div class="skill-tags depth-3d">
+            <span>Ps</span>
+            <span>Ai</span>
+            <span>Id</span>
+            <span>Figma</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section id="experience" class="section experience-section" data-observe>
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">03 / JOURNEY</span>
+        <h2 class="section-title">Experience &amp; Training</h2>
+        <p class="section-subtitle">
+          Hands-on studio projects, industrial training, and real-world design execution.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal-on-scroll">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card tilt-card" data-tilt-max="8">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="timeline-meta depth-3d">
+              <span class="timeline-date">2025 — Present</span>
+              <span class="timeline-type">Freelance &amp; Portfolio Practice</span>
+            </div>
+            <h3 class="timeline-role depth-3d">Graphic &amp; UI/UX Designer</h3>
+            <p class="timeline-org depth-3d">Independent Creative Projects • Dindigul, Tamil Nadu</p>
+            <ul class="timeline-list depth-3d">
+              <li>
+                Created complete branding and logo concepts focused on geometric clarity,
+                typography, and consistent digital/print presentation.
+              </li>
+              <li>
+                Designed responsive web interfaces and interactive UI prototypes using Figma, HTML5,
+                CSS3, and vanilla JavaScript.
+              </li>
+              <li>
+                Produced marketing posters, social carousels, and retouched visual assets tailored
+                to diverse business themes.
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-on-scroll">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card tilt-card" data-tilt-max="8">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="timeline-meta depth-3d">
+              <span class="timeline-date">2024 — 2025</span>
+              <span class="timeline-type">Design Studio Training</span>
+            </div>
+            <h3 class="timeline-role depth-3d">Graphic Design Trainee</h3>
+            <p class="timeline-org depth-3d">Image Creative Education</p>
+            <ul class="timeline-list depth-3d">
+              <li>
+                Mastered image editing, photo manipulation, and color grading in Adobe Photoshop.
+              </li>
+              <li>
+                Built custom vector logos, brand marks, and scalable icon systems in Adobe
+                Illustrator.
+              </li>
+              <li>
+                Composed multi-page print brochures and editorial layouts with Adobe InDesign.
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-on-scroll">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card tilt-card" data-tilt-max="8">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="timeline-meta depth-3d">
+              <span class="timeline-date">2024</span>
+              <span class="timeline-type">Industrial Visit &amp; Exposure</span>
+            </div>
+            <h3 class="timeline-role depth-3d">Software &amp; Digital Design Intern (IV)</h3>
+            <p class="timeline-org depth-3d">Abserve Tech</p>
+            <ul class="timeline-list depth-3d">
+              <li>
+                Observed agile product workflows connecting UI/UX design specs with frontend
+                engineering teams.
+              </li>
+              <li>
+                Gained practical insight into visual QA, asset export standards, and collaborative
+                delivery timelines.
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-on-scroll">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card tilt-card" data-tilt-max="8">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="timeline-meta depth-3d">
+              <span class="timeline-date">2024</span>
+              <span class="timeline-type">Academic Tech Project</span>
+            </div>
+            <h3 class="timeline-role depth-3d">UI &amp; Computer Vision Project Developer</h3>
+            <p class="timeline-org depth-3d">RVS College of Engineering, Dindigul</p>
+            <ul class="timeline-list depth-3d">
+              <li>
+                Built a real-time driver drowsiness detection system using Python, OpenCV, and Dlib
+                analyzing Eye Aspect Ratio (EAR), Head Pose Estimation, and Blink Rate.
+              </li>
+              <li>
+                Applied CLAHE preprocessing for low-light clarity and a 2-of-3 multi-cue rule to
+                minimize false alerts alongside a clear visual warning HUD.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & RESUME SECTION ==================== -->
+    <section id="education" class="section education-section" data-observe>
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">04 / CREDENTIALS</span>
+        <h2 class="section-title">Education &amp; Certifications</h2>
+        <p class="section-subtitle">
+          Academic foundation in engineering paired with specialized creative design credentials.
+        </p>
+      </div>
+
+      <div class="education-grid">
+        <article class="edu-card tilt-card reveal-on-scroll" data-tilt-max="10">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="edu-badge depth-3d">ACADEMIC DEGREE</span>
+          <h3 class="depth-3d">Bachelor’s Degree</h3>
+          <p class="edu-school depth-3d">RVS College of Engineering, Dindigul</p>
+          <p class="edu-desc depth-3d">
+            Built strong analytical problem-solving, software fundamentals, and technical
+            project execution including real-time image processing systems.
+          </p>
+        </article>
+
+        <article class="edu-card tilt-card reveal-on-scroll" data-tilt-max="10">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="edu-badge depth-3d">HIGHER SECONDARY (12TH)</span>
+          <h3 class="depth-3d">Higher Secondary Certificate</h3>
+          <p class="edu-school depth-3d">Govt Kallar Higher Secondary School, Anaipatti</p>
+          <p class="edu-desc depth-3d">
+            Completed higher secondary studies with disciplined focus on mathematics, visual
+            reasoning, and communication.
+          </p>
+        </article>
+
+        <article class="edu-card tilt-card reveal-on-scroll" data-tilt-max="10">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="edu-badge depth-3d">CERTIFICATION</span>
+          <h3 class="depth-3d">Graphic Design Program</h3>
+          <p class="edu-school depth-3d">Image Creative Education</p>
+          <p class="edu-desc depth-3d">
+            Comprehensive creative training in Adobe Photoshop, Illustrator, InDesign, brand
+            identity design, typography, and print/digital workflows.
+          </p>
+        </article>
+
+        <article class="edu-card tilt-card reveal-on-scroll" data-tilt-max="10">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="edu-badge depth-3d">INDUSTRIAL TRAINING</span>
+          <h3 class="depth-3d">Industrial Visit &amp; Tech Certification</h3>
+          <p class="edu-school depth-3d">Abserve Tech (IV)</p>
+          <p class="edu-desc depth-3d">
+            Certified industry exposure covering real-world software product pipelines, creative
+            team collaboration, and UI handoff standards.
+          </p>
+        </article>
+      </div>
+
+      <!-- Downloadable Resume Banner -->
+      <div class="resume-banner red-card tilt-card reveal-on-scroll" data-tilt-max="6">
+        <div class="card-glare" aria-hidden="true"></div>
+        <div class="resume-banner-copy depth-3d">
+          <span class="resume-tag">CURRICULUM VITAE</span>
+          <h3>Ready to collaborate? Grab a copy of my resume.</h3>
+          <p>
+            Download my original resume document or preview a clean print-ready summary of my
+            design skills, projects, and credentials.
+          </p>
+        </div>
+        <div class="resume-actions depth-3d">
+          <a href="./Manoj_Graphic_Designer_Resume%20(1).docx" download="Manoj_Graphic_Designer_Resume.docx"
+            class="btn btn-resume-download">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" x2="12" y1="15" y2="3"></line>
+            </svg>
+            <span>Download Resume (.DOCX)</span>
+          </a>
+          <button type="button" class="btn btn-resume-preview" id="open-resume-modal">
+            <span>Preview / Print CV</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section" data-observe>
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">05 / LET’S CONNECT</span>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">
+          Have a branding concept, UI/UX product, or creative role in mind? Let’s build something
+          memorable.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info Panel -->
+        <div class="contact-info reveal-on-scroll">
+          <div class="contact-card red-card tilt-card" data-tilt-max="8">
+            <div class="card-glare" aria-hidden="true"></div>
+            <h3 class="depth-3d">Direct Contact</h3>
+            <p class="contact-lead depth-3d">
+              Available for full-time junior designer roles, UI/UX internships, and freelance brand
+              identity commissions.
+            </p>
+
+            <ul class="contact-details depth-3d">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:manojmm4493@gmail.com">manojmm4493@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919025721720">+91 90257 21720</a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span>Dindigul, Tamil Nadu, India</span>
+              </li>
+              <li>
+                <span class="contact-label">Languages</span>
+                <span>English &amp; Tamil (Read, Write, Speak)</span>
+              </li>
+            </ul>
+
+            <div class="social-row depth-3d" aria-label="Social Media Links">
+              <a href="https://www.behance.net/manojmano24/projects/" target="_blank" rel="noopener noreferrer"
+                class="social-pill" aria-label="Behance Portfolio">
+                Behance
+              </a>
+
+              </a>
+              <a href="https://www.linkedin.com/in/manoj-s-507919456/" target="_blank" rel="noopener noreferrer"
+                class="social-pill" aria-label="LinkedIn Profile">
+                LinkedIn
+              </a>
+              <a href="https://www.instagram.com/mx_no_x?cnvx=MW9ocnc1a2hzaXN3Nw==/" target="_blank"
+                rel="noopener noreferrer" class="social-pill" aria-label="Instagram Design Feed">
+                Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form reveal-on-scroll" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="e.g., Aarav Sharma" required
+              autocomplete="name" />
+            <span class="field-error" id="error-name" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Project Details or Message</label>
+            <textarea id="contact-message" name="message" rows="5"
+              placeholder="Tell me about your brand, UI/UX project, timeline, or opportunity..." required></textarea>
+            <span class="field-error" id="error-message" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+            <span>Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" x2="11" y1="2" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            const form = document.getElementById("contact-form");
+            const statusBox = document.getElementById("form-status");
+
+            // Unga WhatsApp number (country code-oda, + illama, space illama)
+            // Example: 919876543210
+            const WHATSAPP_NUMBER = "919025721720";
+
+            const fields = {
+              name: {
+                input: document.getElementById("contact-name"),
+                error: document.getElementById("error-name"),
+              },
+              message: {
+                input: document.getElementById("contact-message"),
+                error: document.getElementById("error-message"),
+              },
+            };
+
+            function validate() {
+              let valid = true;
+              Object.values(fields).forEach(({ error }) => (error.textContent = ""));
+
+              if (fields.name.input.value.trim().length < 2) {
+                fields.name.error.textContent = "Please enter your name.";
+                valid = false;
+              }
+
+              if (fields.message.input.value.trim().length < 10) {
+                fields.message.error.textContent = "Please write at least 10 characters.";
+                valid = false;
+              }
+
+              return valid;
+            }
+
+            form.addEventListener("submit", function (e) {
+              e.preventDefault();
+
+              if (!validate()) {
+                statusBox.textContent = "Please fix the errors above.";
+                return;
+              }
+
+              const name = fields.name.input.value.trim();
+              const message = fields.message.input.value.trim();
+
+              const text =
+                `*New Project Enquiry*\n\n` +
+                `*Name:* ${name}\n` +
+                `*Project Details:* ${message}`;
+
+              const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+              statusBox.textContent = "Opening WhatsApp...";
+              window.open(url, "_blank", "noopener");
+
+              form.reset();
+            });
+          });
+        </script>
+
+        <!-- ==================== FOOTER ==================== -->
+        <footer class="site-footer">
+          <div class="container footer-inner">
+            <p class="footer-copy">
+              &copy; <span id="current-year">2026</span> <strong>Manoj</strong> — Graphic Designer &amp;
+              UI/UX Designer. Crafted in HTML5, CSS3 &amp; Vanilla JavaScript.
+            </p>
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+              <span>Back to Top</span>
+              <span aria-hidden="true">↑</span>
+            </a>
+          </div>
+        </footer>
+
+        <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+        <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+          hidden>
+          <div class="modal-dialog">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+              &times;
+            </button>
+            <div class="modal-visual">
+              <img id="modal-img" src="" alt="" />
+            </div>
+            <div class="modal-content">
+              <span class="modal-cat" id="modal-cat"></span>
+              <h3 class="modal-title" id="modal-title"></h3>
+              <p class="modal-summary" id="modal-summary"></p>
+
+              <div class="modal-details-grid">
+                <div>
+                  <h4>Challenge &amp; Approach</h4>
+                  <p id="modal-approach"></p>
+                </div>
+                <div>
+                  <h4>Key Deliverables</h4>
+                  <ul id="modal-deliverables"></ul>
+                </div>
+              </div>
+
+              <div class="modal-tools" id="modal-tools"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== RESUME PREVIEW MODAL ==================== -->
+        <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true"
+          aria-labelledby="resume-modal-title" hidden>
+          <div class="modal-dialog resume-dialog">
+            <button type="button" class="modal-close" id="resume-modal-close" aria-label="Close resume preview">
+              &times;
+            </button>
+            <div class="resume-sheet" id="resume-sheet">
+              <header class="resume-sheet-header">
+                <div>
+                  <h3 id="resume-modal-title">Manoj</h3>
+                  <p class="resume-sheet-role">Graphic Designer &amp; UI/UX Designer</p>
+                </div>
+                <div class="resume-sheet-contact">
+                  <span>Dindigul, Tamil Nadu</span>
+                  <span>+91 90257 21720</span>
+                  <span>manojmm4493@gmail.com</span>
+                </div>
+              </header>
+
+              <div class="resume-sheet-body">
+                <div class="resume-block">
+                  <h4>Professional Summary</h4>
+                  <p>
+                    Motivated and creative Graphic Designer &amp; UI/UX Designer with a strong interest
+                    in visual communication, branding, logo design, and interactive digital interfaces.
+                    Skilled in Adobe Photoshop, Illustrator, InDesign, Figma, HTML5, CSS3, and JavaScript.
+                  </p>
+                </div>
+
+                <div class="resume-two-col">
+                  <div class="resume-block">
+                    <h4>Design &amp; Technical Skills</h4>
+                    <ul>
+                      <li>Adobe Photoshop, Illustrator, InDesign</li>
+                      <li>Brand Identity &amp; Logo Design</li>
+                      <li>UI/UX Wireframing &amp; Prototyping</li>
+                      <li>Typography, Layout &amp; Color Theory</li>
+                      <li>HTML5, CSS3 &amp; Vanilla JavaScript</li>
+                    </ul>
+                  </div>
+
+                  <div class="resume-block">
+                    <h4>Education &amp; Certifications</h4>
+                    <ul>
+                      <li><strong>Degree</strong> — RVS College of Engineering, Dindigul</li>
+                      <li><strong>Higher Secondary (12th)</strong> — Govt Kallar HSS, Anaipatti</li>
+                      <li><strong>Graphic Design</strong> — Image Creative Education</li>
+                      <li><strong>Industrial Training</strong> — Abserve Tech (IV)</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="resume-block">
+                  <h4>Featured Highlights</h4>
+                  <ul>
+                    <li>
+                      <strong>Branding &amp; Logo Design:</strong> Created cohesive logo concepts,
+                      typography systems, and print/digital identity guidelines.
+                    </li>
+                    <li>
+                      <strong>Real-Time Drowsiness Detection System:</strong> Built using Python,
+                      OpenCV, and Dlib analyzing EAR, Head Pose, and Blink Rate with CLAHE preprocessing.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="resume-sheet-actions no-print">
+                <a href="./Manoj_Graphic_Designer_Resume%20(1).docx" download="Manoj_Graphic_Designer_Resume.docx"
+                  class="btn btn-primary">
+                  Download .DOCX
+                </a>
+                <button type="button" class="btn btn-secondary" id="print-resume-btn">
+                  Print / Save as PDF
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
